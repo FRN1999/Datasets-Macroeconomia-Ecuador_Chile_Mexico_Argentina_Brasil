@@ -2,7 +2,7 @@
 
 **Pregunta central:** *¿Por qué Chile se distanció del resto de la región en estos 40 años y qué lección deja para Ecuador?*
 
-Repositorio oficial del **Grupo [#]** para la Tarea 2 de Macroeconomía. Contiene las bases de datos oficiales (Banco Mundial, FMI y PNUD), los notebooks de limpieza y visualización en Google Colab, y los gráficos finales del informe.
+Repositorio que contiene las bases de datos oficiales (Banco Mundial, FMI y PNUD), los notebooks de limpieza y visualización en Google Colab, y los gráficos finales del informe.
 
 ---
 
@@ -28,17 +28,6 @@ macro-latam-1985-2025/
 
 ---
 
-## Roles del equipo
-
-| Integrante | País líder | Rol transversal | Parte de Ecuador |
-| :--- | :--- | :--- | :--- |
-| **Integrante 1** | **Chile** | Líder de Datos y Gráficos (Colab / GitHub) | Crecimiento PIB real y PIB per cápita |
-| **Integrante 2** | **Argentina** | Líder de Metodología y Vacíos | Inflación (IPC) y Dolarización (2000) |
-| **Integrante 3** | **Brasil** | Líder de Marco Conceptual y Edición | Desempleo e IDH |
-| **Integrante 4** | **México** | Líder de APA 7, Video/Foro y Entrega | Cuenta corriente y Deuda pública |
-
----
-
 ## Fuentes oficiales y notas de datos
 
 1. **Banco Mundial — World Development Indicators (WDI):**
@@ -50,26 +39,4 @@ macro-latam-1985-2025/
 3. **PNUD — Human Development Report (HDR 2026):**
    * Serie: `Human Development Index (value)` (1990–2025, 0 vacíos).
 
----
 
-## Cómo trabajar en Google Colab
-
-Para cargar los datos directamente desde este repositorio en Google Colab, ejecuten esta celda al inicio del notebook (reemplazando `USUARIO` y `REPO` por los de su cuenta):
-
-```python
-!git clone https://github.com/USUARIO/REPO.git
-%cd REPO
-```
-
-Si ya clonaron el repositorio y quieren traer los últimos cambios del equipo:
-
-```python
-!git pull
-```
-
----
-
-## Fechas clave
-
-* **Martes 8 de diciembre (clase):** Llevar al menos 1–2 gráficos terminados para la asesoría de 20 minutos.
-* **Miércoles 9 de diciembre (23:59):** Entrega final (`T2_Grupo#.pdf` y `T2_Grupo#_datos.ipynb`).
