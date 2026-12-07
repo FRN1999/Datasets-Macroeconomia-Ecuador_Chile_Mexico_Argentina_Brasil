@@ -22,7 +22,7 @@ macro-latam-1985-2025/
 │   └── T2_Grupo#_datos.ipynb            # Notebook principal (limpieza + 7 gráficos)
 ├── figures/                             # Gráficos finales exportados en PNG (300 dpi)
 ├── docs/
-│   └── T2_Plantilla_Informe_Macroeconomia.docx
+│   └── Informe_Macroeconomia.docx
 └── README.md
 ```
 
